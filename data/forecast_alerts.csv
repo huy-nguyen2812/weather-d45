@@ -1,8 +1,8 @@
 date,t_max_forecast,apparent_temperature_max,precipitation_sum,alert,alert_humid
-2026-12-25,32.9,36.9,1.0,Bình thường,Bình thường
-2026-12-26,33.7,37.5,1.7,Bình thường,Bình thường
-2026-12-27,32.8,35.1,0.0,Bình thường,Bình thường
-2026-12-28,31.5,36.8,0.0,Bình thường,Bình thường
-2026-12-29,33.1,38.3,0.0,Bình thường,Bình thường
-2026-12-30,33.5,37.6,0.0,Bình thường,Bình thường
-2026-12-31,33.6,37.9,0.0,Bình thường,Bình thường
+2026-12-26,32.9,36.8,0.2,Bình thường,Bình thường
+2026-12-27,31.9,34.9,0.0,Bình thường,Bình thường
+2026-12-28,32.2,36.5,0.0,Bình thường,Bình thường
+2026-12-29,33.1,37.5,1.2,Bình thường,Bình thường
+2026-12-30,33.3,38.2,0.0,Bình thường,Bình thường
+2026-12-31,33.5,38.5,0.0,Bình thường,Bình thường
+2027-01-01,33.7,39.0,1.2,Bình thường,Bình thường
